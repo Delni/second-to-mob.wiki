@@ -7,3 +7,4 @@ You will find here the different steps, represented as tag you can checkout to a
  - [[00. It's dangerous to go alone, take this ! (Initialization)]]
 
 ## Prerequisites
+You should have on your computer Node.js and a package manager (such as npm or yarn). If this is not the case, head over to https://nodejs.org/ to install it.
