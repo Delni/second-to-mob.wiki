@@ -5,3 +5,5 @@ You will find here the different steps, represented as tag you can checkout to a
 
 ## Table of content 
  - [[00. It's dangerous to go alone, take this ! (Initialization)]]
+
+## Prerequisites
